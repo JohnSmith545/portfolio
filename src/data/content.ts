@@ -284,9 +284,9 @@ export const experience = [
     note: "Software consultancy building client platforms. Main contributor to Reviva and TMS, feature contributor to Flinki. Completed the Hytel AI Enablement Program (RAG final project and an enterprise RAG assistant capstone).",
   },
   {
-    role: "Rate Programmer",
+    role: "Rate Programmer Trainee",
     org: "Quadrant Information Services",
-    period: "Oct 2025 - Nov 2025",
+    period: "Oct 2025 - Dec 2025",
     note: "",
   },
   {
